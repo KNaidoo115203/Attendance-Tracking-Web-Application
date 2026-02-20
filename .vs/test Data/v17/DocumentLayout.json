@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\naido\\Desktop\\teli project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1AFA0B68-7D4B-467D-86F9-9FF970662940}|test Data.csproj|c:\\users\\naido\\desktop\\teli project\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AFA0B68-7D4B-467D-86F9-9FF970662940}|test Data.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AFA0B68-7D4B-467D-86F9-9FF970662940}|test Data.csproj|c:\\users\\naido\\desktop\\teli project\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AFA0B68-7D4B-467D-86F9-9FF970662940}|test Data.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AFA0B68-7D4B-467D-86F9-9FF970662940}|test Data.csproj|c:\\users\\naido\\desktop\\teli project\\views\\home\\qrgen.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AFA0B68-7D4B-467D-86F9-9FF970662940}|test Data.csproj|solutionrelative:views\\home\\qrgen.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AFA0B68-7D4B-467D-86F9-9FF970662940}|test Data.csproj|c:\\users\\naido\\desktop\\teli project\\views\\home\\teacherview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AFA0B68-7D4B-467D-86F9-9FF970662940}|test Data.csproj|solutionrelative:views\\home\\teacherview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AFA0B68-7D4B-467D-86F9-9FF970662940}|test Data.csproj|c:\\users\\naido\\desktop\\teli project\\views\\home\\teacherhome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AFA0B68-7D4B-467D-86F9-9FF970662940}|test Data.csproj|solutionrelative:views\\home\\teacherhome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\naido\\Desktop\\teli project\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\naido\\Desktop\\teli project\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AQIAAKoAAAAAAAAAAAAkwJ4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-23T12:00:17.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\naido\\Desktop\\teli project\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\naido\\Desktop\\teli project\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-23T11:03:04.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "qrgen.cshtml",
+              "DocumentMoniker": "C:\\Users\\naido\\Desktop\\teli project\\Views\\Home\\qrgen.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\qrgen.cshtml",
+              "ToolTip": "C:\\Users\\naido\\Desktop\\teli project\\Views\\Home\\qrgen.cshtml",
+              "RelativeToolTip": "Views\\Home\\qrgen.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-21T17:45:03.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TeacherHome.cshtml",
+              "DocumentMoniker": "C:\\Users\\naido\\Desktop\\teli project\\Views\\Home\\TeacherHome.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\TeacherHome.cshtml",
+              "ToolTip": "C:\\Users\\naido\\Desktop\\teli project\\Views\\Home\\TeacherHome.cshtml",
+              "RelativeToolTip": "Views\\Home\\TeacherHome.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-08T16:24:06.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TeacherView.cshtml",
+              "DocumentMoniker": "C:\\Users\\naido\\Desktop\\teli project\\Views\\Home\\TeacherView.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\TeacherView.cshtml",
+              "ToolTip": "C:\\Users\\naido\\Desktop\\teli project\\Views\\Home\\TeacherView.cshtml",
+              "RelativeToolTip": "Views\\Home\\TeacherView.cshtml",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAAAGcAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-08T16:21:58.233Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
